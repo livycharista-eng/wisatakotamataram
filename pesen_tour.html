@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>PESAN TOUR GUIDE</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+</style>
+<style>
+body {
+	font-family: 'Nunito',sans-serif;
+	font-weight: 500;
+	margin: 4px 2px;
+	background-image: url('pesen.png');
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	background-size: 100% 100%;	
+	margin:30px;
+	padding-left: 300px;
+	padding-right: 300px;
+	padding-top: 10px;
+	padding-bottom; 15px;
+	color: white;
+	}
+
+button {
+ 	transform: translate(-50, -50);
+	background-color: #f5f7f7;
+	border: none;
+	color: #000807;
+	padding: 1.3em 3em;
+	text-align: center;
+	text-decoration: none;
+	display: inline-block;
+	font-size: 12 px;
+	font-weight: 500;
+	font-family: 'Nunito',sans-serif;
+	margin: 4px 2px;
+	cursor: pointer;
+	border-radius: 45px;
+	box-shadow: 0px 8px 15px rgba(0, 0, 0.1);
+	transition: 0.6s;
+	overflow: hidden;
+	letter-spacing: 2.5px;
+	text-transform: uppercase;
+	}	
+
+button: focus {
+	otline: none;
+	}
+
+button:before {
+    content: '';
+    display: block;
+    background:rgba(246, 203, 234, 0.8)
+    width: 60px;
+    height: 100%;
+    left: 0;
+    top: 0;
+    opacity: .5;
+    filter: blur(30px);
+    transform: translateX(-130px) skewX(-15deg);
+}
+
+button:after {
+    content: '';
+    display: block;
+    background:rgba(246, 203, 234, 0.8)
+    width: 30px;
+    height: 100%;
+    left: 30px;
+    top: 0;
+    opacity: 0;
+    filter: blur(30px);
+    transform: translateX(-100px) scaleX(-15deg);
+}
+
+button:hover {
+   background: #d4bebc;
+   cursor: pointer;
+}
+
+button:hover:before {
+ transform: translateX(300px) skewX(-15deg);
+ opacity: .6;
+ transition: .7s;
+}
+
+button:hover:after {
+ transform: translateX(300px) skewX(-15deg);
+ opacity: 1;
+ transition: .7s;
+}
+
+.glass-card {
+	background: rgba(255, 255, 255, 0.2);
+	backdrop-filter: blur(20px);
+	border-radius: 20px;
+	box-shadow: 0 4px 30px rgba(0, 0, 0, 9.1);
+	border: 1px solid rgba(255, 255, 255, 0.3)
+	color: white;
+	width: 50rem;
+	height: 30rem;
+	padding: 2.5rem;
+	}
+
+</style>
+</head>
+
+<body>
+<div class="glass-card">
+<h1> Form Pemesanan Tour Guide</h1>
+	<form action="halaman_hasil.html" method="post">
+
+	<label>Nama Lengkap</label>&emsp;&emsp;&emsp;
+<input type="text" name="nama_lengkap"><br><br><br>
+
+	<label>No KTP</label>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;
+<input type="text" name="no_ktp"><br><br><br>
+
+	<label>Tanggal kedatangan</label>&ensp;&ensp;
+<input type="date" name="tanggal_kedatangan"<br><br><br><br>	
+
+	<label>Jumlah rombongan</label>&ensp;&emsp;
+<input type="number" name="jumlah_rombongan" min="1"><br><br><br>
+
+	<label>Request khusus:</label> <br><br>
+<input type="textarea" name="request_khusus"><br><br><br>
+
+<input type="submit" value="Kirim Data">
+	
+</form>
+
+</form>
+</center
+
+
+</body>
+</html>
